@@ -1,0 +1,11 @@
+unstructured[all-docs]
+langchain
+langchain-chroma
+langchain-community
+langchain-openai
+langchain-ollama
+chromadb
+gradio
+python-dotenv
+pypdf
+pillow
