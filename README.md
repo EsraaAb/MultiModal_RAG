@@ -48,6 +48,12 @@ A production-ready **Multimodal RAG (Retrieval-Augmented Generation)** system th
 - Open http://127.0.0.1:7860 in your browser
 
 
+## Demo 
+<img width="1857" height="927" alt="Screenshot from 2026-06-22 19-57-01" src="https://github.com/user-attachments/assets/db16c3a5-6573-42e7-ab3f-2c256ab1a442" />
+
+## Architecture
+<img width="1408" height="768" alt="Gemini_Generated_Image_mejfpwmejfpwmejf" src="https://github.com/user-attachments/assets/636b903a-f4e0-48c7-9a2f-9a6b763e6163" />
+
 
 ## Technologies
 1) PDF Processing:Unstructured.io
